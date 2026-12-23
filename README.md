@@ -1,9 +1,13 @@
-<h1 align="center">Hi 👋, I'm Sharvari Ambekar</h1>
-<h3 align="center">btech cse student , aspiring software developer</h3>
+<<h1 align="center">Hi 👋, I'm Sharvari Ambekar</h1>
+<h3 align="center">BTech CSE Student , Aspiring Software Developer</h3>
 
 - 🌱 I’m currently learning **c++, c , html , css , javascript , dsa , python**
 
+- 💬 Ask me about **HTML , CSS , Beginner Programming , Coding Projects**
+
 - 📫 How to reach me **sharvari.ambekar08@gmail.com**
+
+- ⚡ Fun fact **I turn curiosity into code , one project at a time.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
