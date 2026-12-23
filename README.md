@@ -1,4 +1,6 @@
-<!-- ================= ANIMATED HEADER ================= -->
+<
+</div>
+!-- ================= ANIMATED HEADER ================= -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:EC4899&height=220&section=header&text=Sharvari%20Ambekar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BTech%20CSE%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=16&descAlignY=60" />
 
@@ -20,6 +22,25 @@
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
+---
+
+## 👩‍💻 About Me<!-- ================= ANIMATED HEADER ================= -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:EC4899&height=220&section=header&text=Sharvari%20Ambekar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BTech%20CSE%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=16&descAlignY=60" alt="Sharvari Ambekar header" />
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Sharvari+Ambekar;BTech+CSE+Student;Aspiring+Software+Developer;Learning+DSA+%26+Web+Development;Turning+curiosity+into+code" alt="Animated introduction" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:sharvari.ambekar08@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
 </div>
 
 ---
@@ -33,7 +54,7 @@
 - 🚀 Building projects to strengthen my programming skills
 - 💬 Ask me about HTML, CSS and beginner programming
 - 📫 Reach me at **sharvari.ambekar08@gmail.com**
-- ⚡ Fun fact: I turn curiosity into code, one project at a time.
+- ⚡ I turn curiosity into code, one project at a time.
 
 ---
 
@@ -70,32 +91,6 @@
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub Statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity Graph" />
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
@@ -106,9 +101,6 @@
 <a href="mailto:sharvari.ambekar08@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
 
 <br/><br/>
 
@@ -116,6 +108,6 @@
 
 *Keep learning, keep building, keep growing.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:EC4899&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:EC4899&height=120&section=footer" alt="Footer" />
 
 </div>
